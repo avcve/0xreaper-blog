@@ -340,12 +340,31 @@ aside.right-col{
   .topbar{display:none;}
 }
 
+
 footer{
   margin-left:250px;
   text-align:center; padding:2rem; color:var(--muted);
   font-family:'JetBrains Mono',monospace; font-size:0.72rem;
   border-top:1px solid var(--line);
 }
+
 @media (max-width:800px){
   footer{margin-left:0;}
+}
+
+
+
+/* Post images scale to the column */
+.post-content img{
+  max-width:100%;
+  height:auto;
+  display:block;
+  margin:1.5rem 0;
+  border:1px solid var(--line);
+  border-radius:6px;
+}
+
+/* Tighter side padding on phones so the text gets more room */
+@media (max-width:640px){
+  main.feed{padding:1.25rem 1rem;}
 }
